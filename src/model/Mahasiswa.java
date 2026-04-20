@@ -1,0 +1,1 @@
+// TODO: isi class model (representasi tabel)
